@@ -1,0 +1,5 @@
+api_key = 'xkq6jodcb1h2jnhp'
+api_secret = 'rfb90y8tyuab63ggwi5rry9htz4y3rho'
+user_id = 'ZAF925'
+user_password = 'Ragram@312'
+totp_key = 'P255ECPDYKEII7JMDCNLVI3DOIRNGRMF'
